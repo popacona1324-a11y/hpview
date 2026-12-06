@@ -15,7 +15,9 @@ jobs:
         with:
           gradle-version: 9.2.0
       - run: gradle build
+        working-directory: hpview
       - uses: actions/upload-artifact@v4
         with:
           name: hpview-mod
-          path: build/libs/*.jar
+          path: hpview/build/libs/*.jar
+        
